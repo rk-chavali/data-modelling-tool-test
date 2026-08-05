@@ -1,4 +1,7 @@
-# Model files are always written with LF endings. Without this, git on Windows
-# checks them out as CRLF and every file looks modified, which drowns real diffs.
-*.yaml text eol=lf
-*.yml  text eol=lf
+# Everything in a model repo is text, and it is always written with LF endings.
+#
+# The catch-all matters: without it, git on Windows checks files out as CRLF, and a
+# Linux reader of the same checkout — a container, a CI runner — sees every one of
+# them as modified. That noise would make the change list useless, which is the one
+# thing a git-native tool cannot afford.
+* text=auto eol=lf
