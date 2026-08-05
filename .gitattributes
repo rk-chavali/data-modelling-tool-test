@@ -1,0 +1,4 @@
+# Model files are always written with LF endings. Without this, git on Windows
+# checks them out as CRLF and every file looks modified, which drowns real diffs.
+*.yaml text eol=lf
+*.yml  text eol=lf
