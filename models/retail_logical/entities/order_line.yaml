@@ -1,0 +1,42 @@
+id: ent_order_line
+kind: entity
+name: OrderLine
+model: retail_logical
+description: One product at one price within an order. Identity depends on the order.
+subjectArea: Sales
+entityType: weak
+attributes:
+  - id: att_ol_order
+    name: Order Identifier
+    logicalType: string
+    required: true
+    inherited: true
+    inheritedFrom: order_contains_order_line
+  - id: att_ol_num
+    name: Line Number
+    logicalType: integer
+    required: true
+    inherited: false
+  - id: att_ol_sku
+    name: Stock Keeping Unit
+    logicalType: string
+    required: true
+    inherited: false
+  - id: att_ol_qty
+    name: Quantity
+    required: true
+    domain: quantity
+    inherited: false
+  - id: att_ol_price
+    name: Unit Price
+    required: true
+    domain: money
+    inherited: false
+primaryKey:
+  - Order Identifier
+  - Line Number
+constraints:
+  - name: ck_quantity_positive
+    description: A line must order at least one unit.
+    assert: true
+    expression: quantity > 0

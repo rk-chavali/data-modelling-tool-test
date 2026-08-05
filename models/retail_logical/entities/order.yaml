@@ -1,0 +1,26 @@
+id: ent_order
+kind: entity
+name: Order
+model: retail_logical
+subjectArea: Sales
+entityType: entity
+attributes:
+  - id: att_ord_id
+    name: Order Identifier
+    logicalType: string
+    required: true
+    inherited: false
+  - id: att_ord_customer
+    name: Customer Identifier
+    required: true
+    domain: customer_id
+    inherited: true
+    inheritedFrom: customer_places_order
+  - id: att_ord_date
+    name: Order Date
+    logicalType: date
+    required: true
+    inherited: false
+primaryKey:
+  - Order Identifier
+conceptRef: retail_concept:Order

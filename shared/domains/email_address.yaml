@@ -1,0 +1,14 @@
+id: dom_email
+kind: domain
+name: email_address
+logicalType: string
+physicalType: STRING
+nullable: true
+classification:
+  categories:
+    - pii
+    - contact
+  policyTagName: pii/contact
+  sensitivity: confidential
+  subjectIdentifier: true
+pattern: ^[^@\s]+@[^@\s]+\.[^@\s]+$

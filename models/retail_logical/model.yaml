@@ -1,0 +1,6 @@
+id: mdl_logical
+kind: model
+name: retail_logical
+tier: logical
+derivedFrom: retail_concept
+namingStandard: corporate

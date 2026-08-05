@@ -1,0 +1,19 @@
+id: rel_product_order_line
+kind: relationship
+name: product_appears_on_order_line
+model: retail_logical
+tier: logical
+parent:
+  attributes:
+    - Stock Keeping Unit
+  cardinality: exactly-one
+  ref: Product
+  verbPhrase: appears on
+child:
+  attributes:
+    - Stock Keeping Unit
+  cardinality: zero-or-more
+  ref: OrderLine
+  verbPhrase: refers to
+assert: true
+identifying: false

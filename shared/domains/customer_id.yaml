@@ -1,0 +1,10 @@
+id: dom_customer_id
+kind: domain
+name: customer_id
+description: Natural key issued by the source CRM. Never reused, never reissued.
+logicalType: string
+physicalType: STRING
+nullable: false
+classification:
+  sensitivity: internal
+  subjectIdentifier: true

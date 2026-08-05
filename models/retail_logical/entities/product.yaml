@@ -1,0 +1,25 @@
+id: ent_product
+kind: entity
+name: Product
+model: retail_logical
+subjectArea: Product
+entityType: entity
+attributes:
+  - id: att_prod_sku
+    name: Stock Keeping Unit
+    logicalType: string
+    required: true
+    inherited: false
+  - id: att_prod_name
+    name: Product Name
+    logicalType: string
+    required: true
+    inherited: false
+  - id: att_prod_price
+    name: List Price
+    required: false
+    domain: money
+    inherited: false
+primaryKey:
+  - Stock Keeping Unit
+conceptRef: retail_concept:Product

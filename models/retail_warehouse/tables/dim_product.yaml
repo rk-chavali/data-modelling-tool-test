@@ -1,0 +1,39 @@
+id: tbl_dim_product
+kind: table
+name: dim_product
+model: retail_warehouse
+subjectArea: Product
+layer: mart
+objectType: table
+columns:
+  - id: col_dp_key
+    name: product_key
+    dataType: INT64
+    mode: REQUIRED
+    domain: surrogate_key
+  - id: col_dp_sku
+    name: sku
+    dataType: STRING
+    mode: REQUIRED
+  - id: col_dp_name
+    name: product_name
+    dataType: STRING
+    mode: REQUIRED
+  - id: col_dp_price
+    name: list_price
+    dataType: NUMERIC(18, 2)
+    mode: NULLABLE
+    domain: money
+primaryKey:
+  - product_key
+uniqueKeys:
+  - name: uk_dim_product_sku
+    columns:
+      - sku
+    assert: true
+dataform:
+  tags:
+    - mart
+    - daily
+  type: table
+entityRef: retail_logical:Product

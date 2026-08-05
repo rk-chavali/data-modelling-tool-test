@@ -1,0 +1,16 @@
+id: dgm_mart
+kind: diagram
+name: Retail Mart Star
+model: retail_warehouse
+nodes:
+  - ref: fct_order_line
+    x: 320
+    y: 220
+  - ref: dim_customer
+    x: 40
+    y: 220
+  - ref: dim_product
+    x: 620
+    y: 220
+displayLevel: keysOnly
+notation: crowsFoot

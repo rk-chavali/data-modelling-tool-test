@@ -1,0 +1,34 @@
+id: tbl_stg_customer
+kind: table
+name: stg_customer
+model: retail_warehouse
+layer: staging
+objectType: table
+dataset: retail_staging
+columns:
+  - id: col_sc_id
+    name: customer_id
+    dataType: STRING
+    mode: REQUIRED
+    domain: customer_id
+  - id: col_sc_name
+    name: customer_name
+    dataType: STRING
+    mode: NULLABLE
+  - id: col_sc_email
+    name: email_address
+    dataType: STRING
+    mode: NULLABLE
+    domain: email_address
+  - id: col_sc_updated
+    name: updated_at
+    dataType: TIMESTAMP
+    mode: REQUIRED
+primaryKey:
+  - customer_id
+dataform:
+  tags:
+    - staging
+    - hourly
+  type: view
+entityRef: retail_logical:Customer

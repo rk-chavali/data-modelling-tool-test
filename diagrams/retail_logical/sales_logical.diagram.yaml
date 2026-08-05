@@ -1,0 +1,25 @@
+id: dgm_logical_sales
+kind: diagram
+name: Sales Logical
+model: retail_logical
+nodes:
+  - ref: Customer
+    x: 80
+    y: 80
+  - ref: Order
+    x: 420
+    y: 80
+  - ref: OrderLine
+    x: 420
+    y: 320
+  - ref: Product
+    x: 80
+    y: 320
+edges:
+  - ref: customer_places_order
+  - ref: order_contains_order_line
+  - ref: product_appears_on_order_line
+autoIncludeSubjectAreas:
+  - Sales
+displayLevel: attributes
+notation: crowsFoot

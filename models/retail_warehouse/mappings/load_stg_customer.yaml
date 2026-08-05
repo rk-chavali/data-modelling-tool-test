@@ -1,0 +1,27 @@
+id: map_stg_customer
+kind: mapping
+name: load_stg_customer
+model: retail_warehouse
+target: stg_customer
+sources:
+  - alias: r
+    filter: r.id IS NOT NULL
+    ref: raw_customer
+columnMappings:
+  - target: customer_id
+    sources:
+      - r.id
+  - target: customer_name
+    sources:
+      - r.full_name
+    expression: TRIM(r.full_name)
+  - target: email_address
+    sources:
+      - r.email_address
+    expression: LOWER(TRIM(r.email_address))
+    rule: Email addresses are lower-cased so they compare reliably.
+  - target: updated_at
+    sources:
+      - r.updated_at
+loadStrategy: full
+stage: raw -> staging

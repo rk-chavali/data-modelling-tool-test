@@ -1,0 +1,19 @@
+id: rel_order_line
+kind: relationship
+name: order_contains_order_line
+model: retail_logical
+tier: logical
+parent:
+  attributes:
+    - Order Identifier
+  cardinality: exactly-one
+  ref: Order
+  verbPhrase: contains
+child:
+  attributes:
+    - Order Identifier
+  cardinality: one-or-more
+  ref: OrderLine
+  verbPhrase: belongs to
+assert: true
+identifying: true

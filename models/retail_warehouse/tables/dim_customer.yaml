@@ -1,0 +1,71 @@
+id: tbl_dim_customer
+kind: table
+name: dim_customer
+model: retail_warehouse
+description: Type 2 customer dimension. One row per customer per period of validity.
+subjectArea: Sales
+layer: mart
+objectType: table
+columns:
+  - id: col_dc_key
+    name: customer_key
+    description: FARM_FINGERPRINT of customer_id and valid_from.
+    dataType: INT64
+    mode: REQUIRED
+    domain: surrogate_key
+  - id: col_dc_id
+    name: customer_id
+    dataType: STRING
+    mode: REQUIRED
+    domain: customer_id
+    attributeRef: retail_logical:Customer.Customer Identifier
+  - id: col_dc_name
+    name: customer_name
+    dataType: STRING
+    mode: NULLABLE
+  - id: col_dc_email
+    name: email_address
+    dataType: STRING
+    mode: NULLABLE
+    domain: email_address
+  - id: col_dc_valid_from
+    name: valid_from
+    dataType: TIMESTAMP
+    mode: REQUIRED
+  - id: col_dc_valid_to
+    name: valid_to
+    dataType: TIMESTAMP
+    mode: NULLABLE
+  - id: col_dc_current
+    name: is_current
+    dataType: BOOL
+    mode: REQUIRED
+  - id: col_dc_hash
+    name: change_hash
+    description: Hash of tracked columns, used to detect a genuine change.
+    dataType: STRING
+    mode: NULLABLE
+primaryKey:
+  - customer_key
+uniqueKeys:
+  - name: uk_dim_customer_version
+    columns:
+      - customer_id
+      - valid_from
+    assert: true
+clustering:
+  - customer_id
+  - is_current
+options:
+  labels:
+    layer: mart
+    contains_pii: "true"
+dataform:
+  tags:
+    - mart
+    - daily
+  protected: true
+  type: incremental
+  uniqueKey:
+    - customer_key
+entityRef: retail_logical:Customer

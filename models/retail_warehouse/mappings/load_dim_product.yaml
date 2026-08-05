@@ -1,0 +1,30 @@
+id: map_dim_product
+kind: mapping
+name: load_dim_product
+model: retail_warehouse
+target: dim_product
+sources:
+  - alias: s
+    ref: stg_order_line
+columnMappings:
+  - target: sku
+    sources:
+      - s.sku
+  - target: product_name
+    sources:
+      - s.sku
+    expression: COALESCE(s.sku, 'UNKNOWN')
+    rule: Placeholder until the product master is onboarded.
+  - target: list_price
+    sources:
+      - s.unit_price
+loadStrategy: scd1
+dimensional:
+  businessKey:
+    - sku
+  conformed: true
+  conformedAs: product
+  role: dimension
+  surrogateKey: product_key
+  surrogateKeyStrategy: hash
+stage: staging -> mart

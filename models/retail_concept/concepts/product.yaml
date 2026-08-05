@@ -1,0 +1,8 @@
+id: cpt_product
+kind: concept
+name: Product
+model: retail_concept
+definition: Something we sell.
+subjectArea: Product
+glossaryTerms:
+  - Stock Keeping Unit

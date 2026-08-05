@@ -1,0 +1,7 @@
+id: dom_quantity
+kind: domain
+name: quantity
+logicalType: integer
+physicalType: INT64
+nullable: true
+minValue: 0

@@ -1,0 +1,13 @@
+id: term_customer
+kind: glossaryTerm
+name: Customer
+model: retail_concept
+definition: A party that has placed at least one order. Prospects are not customers.
+abbreviation: cust
+approvedAt: 2026-02-11
+approvedBy: data-governance@acme.example
+deprecatedSynonyms:
+  - Account
+synonyms:
+  - Buyer
+  - Purchaser

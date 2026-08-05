@@ -1,0 +1,52 @@
+id: map_fct_order_line
+kind: mapping
+name: load_fct_order_line
+model: retail_warehouse
+target: fct_order_line
+sources:
+  - alias: s
+    ref: stg_order_line
+columnMappings:
+  - target: order_id
+    sources:
+      - s.order_id
+  - target: line_num
+    sources:
+      - s.line_num
+  - target: order_date
+    sources:
+      - s.order_date
+  - target: quantity
+    sources:
+      - s.quantity
+  - target: unit_price
+    sources:
+      - s.unit_price
+  - target: line_amount
+    sources:
+      - s.quantity
+      - s.unit_price
+    expression: s.quantity * s.unit_price
+    rule: Line amount is derived, never taken from the source.
+loadStrategy: incremental
+dimensional:
+  businessKey:
+    - order_id
+    - line_num
+  dimensionLookups:
+    - column: customer_key
+      dimension: dim_customer
+      pointInTime: true
+      sourceColumn: customer_id
+      unknownMemberKey: -1
+    - column: product_key
+      dimension: dim_product
+      pointInTime: false
+      sourceColumn: sku
+      unknownMemberKey: -1
+  lookbackDays: 3
+  role: fact
+  surrogateKey: order_line_key
+  surrogateKeyStrategy: hash
+  watermarkColumn: order_date
+stage: staging -> mart

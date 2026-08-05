@@ -1,0 +1,40 @@
+version: 1
+name: retail
+description: |-
+  Example workspace: a small retail warehouse modelled across all three tiers.
+
+  One conceptual model, one logical model derived from it, and one physical model
+  realising that logical model across three warehouse layers (raw, staging, mart).
+  The mappings between layers are what generate the Dataform pipelines.
+
+# Discovery reads meaning from file contents, not paths, so this can stay broad.
+roots:
+  - "."
+
+layout:
+  # Try `dmt reorganize --preset by-layer` — every file moves, nothing changes.
+  preset: by-model-and-kind
+  slugStyle: snake
+
+dataform:
+  - name: analytics
+    remote: git@github.com:acme/dataform-analytics.git
+    branch: main
+    gcp:
+      project: acme-analytics-prod
+      location: europe-west2
+      repository: analytics
+    models:
+      - retail_warehouse
+    # We own declarations and assertions outright — they are pure derivations of
+    # the model. Hand-written transformation SQL is only touched inside the
+    # marked regions below.
+    managed:
+      - definitions/sources/**
+      - definitions/assertions/**
+
+lint:
+  strict: false
+  rules:
+    # Demoted while the raw layer is still being brought under the model.
+    table/noColumns: warning

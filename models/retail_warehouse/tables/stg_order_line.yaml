@@ -1,0 +1,47 @@
+id: tbl_stg_order_line
+kind: table
+name: stg_order_line
+model: retail_warehouse
+layer: staging
+objectType: table
+dataset: retail_staging
+columns:
+  - id: col_sol_order
+    name: order_id
+    dataType: STRING
+    mode: REQUIRED
+  - id: col_sol_num
+    name: line_num
+    dataType: INT64
+    mode: REQUIRED
+  - id: col_sol_customer
+    name: customer_id
+    dataType: STRING
+    mode: REQUIRED
+  - id: col_sol_sku
+    name: sku
+    dataType: STRING
+    mode: REQUIRED
+  - id: col_sol_date
+    name: order_date
+    dataType: DATE
+    mode: REQUIRED
+  - id: col_sol_qty
+    name: quantity
+    dataType: INT64
+    mode: NULLABLE
+    domain: quantity
+  - id: col_sol_price
+    name: unit_price
+    dataType: NUMERIC(18, 2)
+    mode: NULLABLE
+    domain: money
+primaryKey:
+  - order_id
+  - line_num
+dataform:
+  tags:
+    - staging
+    - hourly
+  type: view
+entityRef: retail_logical:OrderLine

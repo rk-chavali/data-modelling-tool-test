@@ -1,0 +1,7 @@
+id: dom_surrogate_key
+kind: domain
+name: surrogate_key
+description: Warehouse-generated key. Deterministic hash of the business key.
+logicalType: bigint
+physicalType: INT64
+nullable: false

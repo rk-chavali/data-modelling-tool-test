@@ -1,0 +1,27 @@
+id: tbl_raw_customer
+kind: table
+name: raw_customer
+model: retail_warehouse
+description: Landed CRM extract. Owned by the ingestion pipeline, not by us.
+layer: raw
+objectType: table
+dataset: retail_raw
+columns:
+  - id: col_rc_id
+    name: id
+    dataType: STRING
+    mode: NULLABLE
+  - id: col_rc_name
+    name: full_name
+    dataType: STRING
+    mode: NULLABLE
+  - id: col_rc_email
+    name: email_address
+    dataType: STRING
+    mode: NULLABLE
+  - id: col_rc_updated
+    name: updated_at
+    dataType: TIMESTAMP
+    mode: NULLABLE
+dataform:
+  type: declaration

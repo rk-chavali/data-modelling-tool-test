@@ -1,0 +1,86 @@
+id: tbl_fct_order_line
+kind: table
+name: fct_order_line
+model: retail_warehouse
+description: Transaction-grain fact. One row per product per order.
+subjectArea: Sales
+layer: mart
+objectType: table
+columns:
+  - id: col_fol_key
+    name: order_line_key
+    dataType: INT64
+    mode: REQUIRED
+    domain: surrogate_key
+  - id: col_fol_order
+    name: order_id
+    description: Degenerate dimension — the order number itself carries the meaning.
+    dataType: STRING
+    mode: REQUIRED
+  - id: col_fol_num
+    name: line_num
+    dataType: INT64
+    mode: REQUIRED
+  - id: col_fol_customer_key
+    name: customer_key
+    dataType: INT64
+    mode: NULLABLE
+  - id: col_fol_product_key
+    name: product_key
+    dataType: INT64
+    mode: NULLABLE
+  - id: col_fol_date
+    name: order_date
+    dataType: DATE
+    mode: REQUIRED
+  - id: col_fol_qty
+    name: quantity
+    dataType: INT64
+    mode: NULLABLE
+    domain: quantity
+  - id: col_fol_price
+    name: unit_price
+    dataType: NUMERIC(18, 2)
+    mode: NULLABLE
+    domain: money
+  - id: col_fol_amount
+    name: line_amount
+    dataType: NUMERIC(18, 2)
+    mode: NULLABLE
+    domain: money
+primaryKey:
+  - order_line_key
+foreignKeys:
+  - name: fk_fol_customer
+    columns:
+      - customer_key
+    assert: true
+    references:
+      columns:
+        - customer_key
+      table: dim_customer
+  - name: fk_fol_product
+    columns:
+      - product_key
+    assert: true
+    references:
+      columns:
+        - product_key
+      table: dim_product
+partitioning:
+  field: order_date
+  granularity: DAY
+  requireFilter: true
+  type: time
+clustering:
+  - customer_key
+  - product_key
+dataform:
+  tags:
+    - mart
+    - daily
+  protected: true
+  type: incremental
+  uniqueKey:
+    - order_line_key
+entityRef: retail_logical:OrderLine

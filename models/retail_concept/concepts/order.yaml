@@ -1,0 +1,6 @@
+id: cpt_order
+kind: concept
+name: Order
+model: retail_concept
+definition: A request from a customer to buy one or more products at agreed prices.
+subjectArea: Sales

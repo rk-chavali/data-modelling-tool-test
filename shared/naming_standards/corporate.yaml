@@ -1,0 +1,48 @@
+id: nst_corporate
+kind: namingStandard
+name: corporate
+description: Corporate naming standards, enforced by `dmt lint` in CI.
+abbreviations:
+  Amount: amount
+  Description: description
+  Identifier: id
+  Number: num
+  Quantity: quantity
+rules:
+  - appliesTo:
+      - entity
+    casing: PascalCase
+    severity: error
+  - appliesTo:
+      - attribute
+    casing: Title Case
+    severity: error
+  - appliesTo:
+      - table
+      - column
+    casing: snake_case
+    severity: error
+  - appliesTo:
+      - table
+    message: physical tables must be prefixed with their role (raw_, stg_, dim_, fct_, br_)
+    requiredPrefix:
+      - raw_
+      - stg_
+      - dim_
+      - fct_
+      - br_
+    severity: error
+  - appliesTo:
+      - column
+    maxLength: 40
+    severity: warning
+  - appliesTo:
+      - column
+    forbiddenWords:
+      - temp
+      - tmp
+      - test
+      - foo
+      - new
+      - old
+    severity: warning

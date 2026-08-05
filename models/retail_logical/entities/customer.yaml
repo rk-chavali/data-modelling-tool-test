@@ -1,0 +1,31 @@
+id: ent_customer
+kind: entity
+name: Customer
+model: retail_logical
+description: A party that has placed at least one order.
+subjectArea: Sales
+entityType: entity
+attributes:
+  - id: att_cust_id
+    name: Customer Identifier
+    required: true
+    domain: customer_id
+    glossaryTerm: retail_concept:Customer
+    inherited: false
+  - id: att_cust_name
+    name: Customer Name
+    logicalType: string
+    required: true
+    inherited: false
+  - id: att_cust_email
+    name: Email Address
+    required: false
+    domain: email_address
+    inherited: false
+primaryKey:
+  - Customer Identifier
+alternateKeys:
+  - name: ak_customer_email
+    attributes:
+      - Email Address
+conceptRef: retail_concept:Customer

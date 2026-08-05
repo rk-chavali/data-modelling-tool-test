@@ -1,0 +1,4 @@
+id: sa_logical_sales
+kind: subjectArea
+name: Sales
+model: retail_logical

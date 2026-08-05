@@ -1,0 +1,34 @@
+id: map_dim_customer
+kind: mapping
+name: load_dim_customer
+model: retail_warehouse
+target: dim_customer
+sources:
+  - alias: s
+    ref: stg_customer
+columnMappings:
+  - target: customer_id
+    sources:
+      - s.customer_id
+  - target: customer_name
+    sources:
+      - s.customer_name
+    trackChanges: true
+  - target: email_address
+    sources:
+      - s.email_address
+    trackChanges: true
+loadStrategy: scd2
+dimensional:
+  businessKey:
+    - customer_id
+  conformed: true
+  conformedAs: customer
+  currentFlagColumn: is_current
+  hashColumn: change_hash
+  role: dimension
+  surrogateKey: customer_key
+  surrogateKeyStrategy: hash
+  validFromColumn: valid_from
+  validToColumn: valid_to
+stage: staging -> mart

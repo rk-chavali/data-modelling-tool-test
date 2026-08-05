@@ -1,0 +1,6 @@
+id: term_sku
+kind: glossaryTerm
+name: Stock Keeping Unit
+model: retail_concept
+definition: The smallest uniquely identifiable, individually sellable product variant.
+abbreviation: sku
