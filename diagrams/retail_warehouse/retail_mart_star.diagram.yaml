@@ -4,13 +4,26 @@ name: Retail Mart Star
 model: retail_warehouse
 nodes:
   - ref: fct_order_line
-    x: 320
-    y: 220
+    x: 700
+    y: 180
   - ref: dim_customer
-    x: 40
-    y: 220
+    x: 80
+    y: 120
   - ref: dim_product
-    x: 620
-    y: 220
+    x: 180
+    y: 460
 displayLevel: keysOnly
+gridSize: 0
 notation: crowsFoot
+shapes:
+  - id: shp_msljl7xbhfe
+    format:
+      align: left
+      fill: none
+      stroke: none
+    height: 40
+    shape: text
+    text: HI Hello
+    width: 60
+    x: 420
+    y: 480

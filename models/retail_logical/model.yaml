@@ -2,5 +2,6 @@ id: mdl_logical
 kind: model
 name: retail_logical
 tier: logical
+namespace: retail
 derivedFrom: retail_concept
 namingStandard: corporate

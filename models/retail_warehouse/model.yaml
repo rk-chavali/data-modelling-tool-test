@@ -2,6 +2,7 @@ id: mdl_warehouse
 kind: model
 name: retail_warehouse
 tier: physical
+namespace: retail
 target:
   project: acme-analytics-prod
   dataset: retail_mart
