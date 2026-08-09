@@ -1,6 +1,0 @@
-id: application_conceptual_fraud_case_note
-kind: concept
-name: Fraud Case Note
-model: application_conceptual
-description: Free-text notes appended by an investigator.
-subjectArea: Transactions

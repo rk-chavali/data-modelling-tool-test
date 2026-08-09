@@ -1,6 +1,0 @@
-id: application_conceptual_employee
-kind: concept
-name: Employee
-model: application_conceptual
-description: Bank staff. Self-references for the reporting line.
-subjectArea: Party

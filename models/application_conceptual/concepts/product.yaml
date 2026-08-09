@@ -1,6 +1,0 @@
-id: application_conceptual_product
-kind: concept
-name: Product
-model: application_conceptual
-description: "Something the bank sells: a current account, a mortgage, a credit card."
-subjectArea: Accounts

@@ -1,6 +1,0 @@
-id: application_conceptual_standing_order
-kind: concept
-name: Standing Order
-model: application_conceptual
-description: A recurring instruction to move money on a schedule.
-subjectArea: Transactions

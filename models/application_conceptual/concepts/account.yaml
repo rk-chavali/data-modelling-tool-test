@@ -1,6 +1,0 @@
-id: application_conceptual_account
-kind: concept
-name: Account
-model: application_conceptual
-description: An instance of a product held by one or more parties.
-subjectArea: Accounts

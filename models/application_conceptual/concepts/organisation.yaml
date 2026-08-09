@@ -1,6 +1,0 @@
-id: application_conceptual_organisation
-kind: concept
-name: Organisation
-model: application_conceptual
-description: A business or trust. Subtype of Party.
-subjectArea: Party
