@@ -13,4 +13,17 @@ nodes:
     x: 620
     y: 220
 displayLevel: keysOnly
+gridSize: 0
 notation: crowsFoot
+shapes:
+  - id: shp_msljl7xbhfe
+    format:
+      align: left
+      fill: none
+      stroke: none
+    height: 40
+    shape: text
+    text: HI Hello
+    width: 60
+    x: 420
+    y: 480
