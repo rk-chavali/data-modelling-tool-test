@@ -7,8 +7,8 @@ nodes:
     x: 700
     y: 180
   - ref: dim_customer
-    x: 80
-    y: 120
+    x: 160
+    y: 100
   - ref: dim_product
     x: 180
     y: 460

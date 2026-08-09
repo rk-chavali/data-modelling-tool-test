@@ -49,6 +49,14 @@ columns:
     name: new_column
     dataType: STRING
     mode: NULLABLE
+  - id: col_01KZJY741ZMATY2R37P4Q17ZYH
+    name: new_column_2
+    dataType: STRING
+    mode: NULLABLE
+  - id: col_01KZJY78D0Z785WT6GYFQ5HCD0
+    name: new_column_3
+    dataType: STRING
+    mode: NULLABLE
 primaryKey:
   - customer_key
 uniqueKeys:

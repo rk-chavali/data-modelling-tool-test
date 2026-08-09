@@ -1,0 +1,38 @@
+id: dgm_01KZJZFZ2DN7S7AB1K960ZAG9D
+kind: diagram
+name: application_conceptual diagram
+model: application_conceptual
+displayLevel: attributes
+gridSize: 0
+notation: crowsFoot
+shapes:
+  - id: shp_mslmy9jphh3
+    format:
+      align: center
+      verticalAlign: middle
+    height: 90
+    shape: table
+    text: ""
+    width: 180
+    x: -470
+    y: -245
+  - id: shp_mslmyj0nod8
+    format:
+      align: center
+      verticalAlign: middle
+    height: 90
+    shape: table
+    text: ""
+    width: 180
+    x: -350
+    y: -145
+  - id: shp_mslmz2drzbt
+    format:
+      align: center
+      verticalAlign: middle
+    height: 90
+    shape: table
+    text: ""
+    width: 180
+    x: -470
+    y: -245

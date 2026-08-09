@@ -1,0 +1,13 @@
+id: dgm_01KZK01SX5MMR702EP5P0M4PFW
+kind: diagram
+name: physical diagram
+model: physical
+nodes:
+  - height: 228
+    ref: dim_application
+    width: 272
+    x: 380
+    y: 240
+displayLevel: attributes
+gridSize: 0
+notation: crowsFoot
