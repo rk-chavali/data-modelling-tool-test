@@ -1,0 +1,6 @@
+id: application_conceptual_individual
+kind: concept
+name: Individual
+model: application_conceptual
+description: A natural person. Subtype of Party.
+subjectArea: Party

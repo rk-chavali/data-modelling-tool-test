@@ -1,0 +1,14 @@
+id: application_conceptual_rel_is_accessed_by
+kind: relationship
+name: is accessed by
+model: application_conceptual
+tier: conceptual
+parent:
+  cardinality: exactly-one
+  ref: application_conceptual_account
+  verbPhrase: is accessed by
+child:
+  cardinality: zero-or-more
+  ref: application_conceptual_card
+assert: true
+identifying: false

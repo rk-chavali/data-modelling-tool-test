@@ -1,0 +1,6 @@
+id: application_conceptual_transaction
+kind: concept
+name: Transaction
+model: application_conceptual
+description: A single movement of money on an account. Immutable once written.
+subjectArea: Transactions

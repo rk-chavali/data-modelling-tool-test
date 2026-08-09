@@ -1,0 +1,14 @@
+id: application_conceptual_rel_is_an_organisation
+kind: relationship
+name: is an organisation
+model: application_conceptual
+tier: conceptual
+parent:
+  cardinality: exactly-one
+  ref: application_conceptual_party
+  verbPhrase: is an organisation
+child:
+  cardinality: zero-or-one
+  ref: application_conceptual_organisation
+assert: true
+identifying: true

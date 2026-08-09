@@ -1,0 +1,7 @@
+id: dom_accountnumber
+kind: domain
+name: AccountNumber
+description: IBAN, up to 34 characters.
+logicalType: string
+physicalType: VARCHAR(34)
+nullable: true

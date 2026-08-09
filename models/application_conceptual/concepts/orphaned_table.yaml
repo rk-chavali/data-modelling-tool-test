@@ -1,0 +1,5 @@
+id: application_conceptual_orphaned_table
+kind: concept
+name: ORPHANED_TABLE
+model: application_conceptual
+description: Left behind by a reverse-engineer.

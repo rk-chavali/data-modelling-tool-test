@@ -1,0 +1,6 @@
+id: application_conceptual_fraud_case
+kind: concept
+name: Fraud Case
+model: application_conceptual
+description: An investigation opened against one or more transactions.
+subjectArea: Transactions

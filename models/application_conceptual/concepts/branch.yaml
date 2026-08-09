@@ -1,0 +1,6 @@
+id: application_conceptual_branch
+kind: concept
+name: Branch
+model: application_conceptual
+description: A physical location.
+subjectArea: Party

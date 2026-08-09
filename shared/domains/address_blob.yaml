@@ -1,0 +1,7 @@
+id: dom_addressblob
+kind: domain
+name: AddressBlob
+description: Legacy key-value address store.
+logicalType: unknown
+physicalType: HSTORE
+nullable: true

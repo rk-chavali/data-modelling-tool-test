@@ -1,0 +1,6 @@
+id: application_conceptual_party
+kind: concept
+name: Party
+model: application_conceptual
+description: "Anyone the bank has a relationship with: a person, a business, or a trust."
+subjectArea: Party

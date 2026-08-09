@@ -1,0 +1,6 @@
+id: application_conceptual_merchant
+kind: concept
+name: Merchant
+model: application_conceptual
+description: A business that accepts card payments.
+subjectArea: Transactions

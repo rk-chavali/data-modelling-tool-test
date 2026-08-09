@@ -1,0 +1,6 @@
+id: application_conceptual_card
+kind: concept
+name: Card
+model: application_conceptual
+description: A physical or virtual card issued against an account.
+subjectArea: Accounts

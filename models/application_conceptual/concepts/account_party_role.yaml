@@ -1,0 +1,6 @@
+id: application_conceptual_account_party_role
+kind: concept
+name: Account Party Role
+model: application_conceptual
+description: Resolves the many-to-many between Account and Party. A joint account has two rows.
+subjectArea: Accounts

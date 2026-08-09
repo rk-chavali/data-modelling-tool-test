@@ -1,0 +1,14 @@
+id: application_conceptual_rel_records
+kind: relationship
+name: records
+model: application_conceptual
+tier: conceptual
+parent:
+  cardinality: exactly-one
+  ref: application_conceptual_account
+  verbPhrase: records
+child:
+  cardinality: zero-or-more
+  ref: application_conceptual_transaction
+assert: true
+identifying: false

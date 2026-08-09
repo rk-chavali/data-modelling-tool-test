@@ -1,0 +1,14 @@
+id: application_conceptual_rel_is_sold_as
+kind: relationship
+name: is sold as
+model: application_conceptual
+tier: conceptual
+parent:
+  cardinality: exactly-one
+  ref: application_conceptual_product
+  verbPhrase: is sold as
+child:
+  cardinality: zero-or-more
+  ref: application_conceptual_account
+assert: true
+identifying: false

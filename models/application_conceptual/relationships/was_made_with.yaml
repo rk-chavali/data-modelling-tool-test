@@ -1,0 +1,14 @@
+id: application_conceptual_rel_was_made_with
+kind: relationship
+name: was made with
+model: application_conceptual
+tier: conceptual
+parent:
+  cardinality: exactly-one
+  ref: application_conceptual_card
+  verbPhrase: was made with
+child:
+  cardinality: zero-or-more
+  ref: application_conceptual_transaction
+assert: true
+identifying: false

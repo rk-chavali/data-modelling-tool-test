@@ -1,0 +1,14 @@
+id: application_conceptual_rel_has_role_on
+kind: relationship
+name: has role on
+model: application_conceptual
+tier: conceptual
+parent:
+  cardinality: exactly-one
+  ref: application_conceptual_account
+  verbPhrase: has role on
+child:
+  cardinality: zero-or-more
+  ref: application_conceptual_account_party_role
+assert: true
+identifying: true

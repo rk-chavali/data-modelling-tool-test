@@ -1,0 +1,7 @@
+id: dom_riskband
+kind: domain
+name: RiskBand
+description: Internal risk grading, AA through DD.
+logicalType: string
+physicalType: VARCHAR(2)
+nullable: true
