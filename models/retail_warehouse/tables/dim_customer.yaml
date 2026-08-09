@@ -45,6 +45,10 @@ columns:
     description: Hash of tracked columns, used to detect a genuine change.
     dataType: STRING
     mode: NULLABLE
+  - id: col_01KZJT3GVGD8QZNN0BNPS4VNPG
+    name: new_column
+    dataType: STRING
+    mode: NULLABLE
 primaryKey:
   - customer_key
 uniqueKeys:
