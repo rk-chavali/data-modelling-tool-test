@@ -1,0 +1,12 @@
+id: tbl_01KZK01PHN3NXSC959BP8B3SYZ
+kind: table
+name: dim_application
+model: physical
+objectType: table
+columns:
+  - id: col_01KZK01PHNHCE6WFQ3CR12VVJC
+    name: id
+    dataType: STRING
+    mode: REQUIRED
+primaryKey:
+  - id

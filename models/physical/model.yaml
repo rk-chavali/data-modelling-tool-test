@@ -1,0 +1,5 @@
+id: model_application_physical
+kind: model
+name: physical
+tier: physical
+namespace: application
