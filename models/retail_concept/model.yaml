@@ -2,5 +2,6 @@ id: mdl_concept
 kind: model
 name: retail_concept
 tier: conceptual
+namespace: retail
 description: What the business talks about, in the words the business uses.
 namingStandard: corporate
