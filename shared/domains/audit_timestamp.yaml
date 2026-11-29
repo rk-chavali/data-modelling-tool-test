@@ -1,0 +1,7 @@
+id: dom_audittimestamp
+kind: domain
+name: AuditTimestamp
+description: When the row was written, in UTC.
+logicalType: timestamp
+physicalType: TIMESTAMP
+nullable: true

@@ -1,0 +1,7 @@
+id: dom_personname
+kind: domain
+name: PersonName
+description: A single name component.
+logicalType: string
+physicalType: VARCHAR(120)
+nullable: true

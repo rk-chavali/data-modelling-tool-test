@@ -1,10 +1,9 @@
 id: dom_money
 kind: domain
-name: money
-description: Monetary amount in the transaction currency.
+name: Money
+description: A monetary amount in the account's own currency.
 logicalType: decimal
-physicalType: NUMERIC(18, 2)
+physicalType: DECIMAL(18,2)
 nullable: true
-precision: 18
-scale: 2
-unit: transaction_currency
+previousNames:
+  - money
